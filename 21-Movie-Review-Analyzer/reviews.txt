@@ -1,0 +1,7 @@
+Movie Review Sentiment Analysis
+
+This movie was amazing and fantastic
+I loved the acting and storyline
+The movie was average and okay
+The film was boring and terrible
+Worst movie I have ever watched

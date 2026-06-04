@@ -1,0 +1,13 @@
+IMAGE FILTER LAB REPORT
+========================================
+
+Filters Applied:
+1. Grayscale Conversion
+2. Gaussian Blur
+3. Edge Detection (Canny)
+
+Generated Files:
+- grayscale.png
+- blurred.png
+- edges.png
+- comparison.png

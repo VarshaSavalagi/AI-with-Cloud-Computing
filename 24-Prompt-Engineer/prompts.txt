@@ -1,0 +1,40 @@
+
+Task 1: Resume Creation
+
+WEAK PROMPT:
+Write my resume.
+
+STRONG PROMPT:
+Create a professional one-page resume for a Computer Science student
+with skills in Python, Machine Learning, Cloud Computing, and NLP.
+Include education, projects, certifications, technical skills,
+and achievements in ATS-friendly format.
+
+Task 2: Business Idea
+
+WEAK PROMPT:
+Give me a business idea.
+
+STRONG PROMPT:
+Suggest 5 AI-based startup ideas for college students.
+For each idea provide:
+1. Problem solved
+2. Target audience
+3. Revenue model
+4. Required technologies
+5. Estimated difficulty level.
+
+Task 3: Study Plan
+
+WEAK PROMPT:
+Make a study plan.
+
+STRONG PROMPT:
+Create a 30-day study plan for Machine Learning.
+Assume beginner-level knowledge.
+Include:
+- Daily goals
+- Practice tasks
+- Project milestones
+- Weekly revision schedule
+Study time: 2 hours per day.

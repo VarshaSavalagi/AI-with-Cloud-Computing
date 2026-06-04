@@ -1,0 +1,13 @@
+Weather,Temperature,Play
+Sunny,Hot,No
+Sunny,Mild,No
+Overcast,Hot,Yes
+Rainy,Cool,Yes
+Rainy,Mild,Yes
+Rainy,Cool,No
+Overcast,Cool,Yes
+Sunny,Cool,No
+Sunny,Mild,Yes
+Rainy,Mild,Yes
+Overcast,Mild,Yes
+Overcast,Hot,Yes
